@@ -1,24 +1,34 @@
-import logo from './logo.svg';
 import './App.css';
-
+import { Routes,Route } from 'react-router-dom';
+import Home from './commonpages/Home';
+import Aboutus from './commonpages/Aboutus';
+import Blog from './commonpages/Blog';
+import Contactus from './commonpages/Contactus';
+import Login from './commonpages/Login';
+import Registration from './commonpages/Registration';
+import Service from './commonpages/Service';
+import Header from './commonpages/Header';
+import Footer from './commonpages/Footer';
 function App() {
   return (
-    <div className="App">
-      <header className="App-header">
-        <img src={logo} className="App-logo" alt="logo" />
-        <p>
-          Edit <code>src/App.js</code> and save to reload.
-        </p>
-        <a
-          className="App-link"
-          href="https://reactjs.org"
-          target="_blank"
-          rel="noopener noreferrer"
-        >
-          Learn React
-        </a>
-      </header>
-    </div>
+    <>
+
+          <Header/>
+    <Routes>
+      <Route path="/Home" element={<Home/>} />
+      <Route path="/Aboutus" element={<Aboutus/>} />
+      <Route path="/Blog" element={<Blog/>} />
+      <Route path="/Contactus" element={<Contactus/>} />
+      <Route path="/Login" element={<Login/>} />
+       <Route path="/Registration" element={<Registration/>} />
+      <Route path="/Service" element={<Service/>} />
+      <Route path="/Header" element={<Header/>} />
+      <Route path="/Footer" element={<Footer/>} />
+     
+      
+    </Routes>
+  <Footer/>
+    </>
   );
 }
 
