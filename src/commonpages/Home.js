@@ -4,38 +4,17 @@ import { Link } from "react-router-dom";
 import { FaBed, FaBath, FaRulerCombined, FaArrowRight } from "react-icons/fa";
 import "slick-carousel/slick/slick.css";
 import "slick-carousel/slick/slick-theme.css";
-
 function Home() {
-    var settings = {
-        dots: false,
-        infinite: true,
-        speed: 500,
-        slidesToShow: 4,
-        slidesToScroll: 1,
-        arrows: true,
-        responsive: [
-            {
-                breakpoint: 1200,
-                settings: {
-                    slidesToShow: 3
-                }
-            },
-            {
-                breakpoint: 992,
-                settings: {
-                    slidesToShow: 2
-                }
-            },
-            {
-                breakpoint: 576,
-                settings: {
-                    slidesToShow: 1
-                }
-            }
-        ]
-    };
+const settings = {
+    dots: false,
+    infinite: true,
+    speed: 500,
+    slidesToShow: 4,
+    slidesToScroll: 1,
 
+    arrows: true,
 
+};
     return (
         <div className="home">
             <section className="hero-banner">
@@ -60,7 +39,6 @@ function Home() {
                             <div className="home-property-card">
                                 <div className="home-property-image">
                                     <img src={require("../Assets/bg1.avif")} alt="Modern luxury house" />
-
                                 </div>
                                 <div className="home-property-info">
                                     <p className="property-status"><span></span> House for sale</p>
@@ -165,102 +143,93 @@ function Home() {
                 </div>
             </section>
             <section className="helpsection">
-                <div className="help">
-                    <h2>Discover how we can help</h2>
-                    <button className="hbtn">Buying</button>
-                    <button className="hbtn">Renting</button>
-                    <button className="hbtn">Selling</button>
-                </div>
-                <div className="helpcards">
-                    <div className="helpseccard">
+    <div className="home-container">
+        <div className="help">
+            <h2>Discover how we can help</h2>
+            <button className="hbtn">Buying</button>
+            <button className="hbtn">Renting</button>
+            <button className="hbtn">Selling</button>
+        </div>
 
-                        <h3>Find out how much you can afford.</h3>
-                        <p>
-                            we'll help you estimate your budget range. Save to youe buyer profile to help in your search.
-                        </p>
-                        <Link to="/Home">Try our affordability calculator</Link>
-                    </div>
-                    <div className="helpseccard">
+        <div className="helpcards">
+            <div className="helpseccard">
+                <h3>Find out how much you can afford.</h3>
+                <p>We'll help you estimate your budget range and make your property search easier.</p>
+                <Link to="/Home">Try our affordability calculator</Link>
+            </div>
 
-                        <h3>Understanding Your monthly costs</h3>
-                        <p>
-                            Get an in-depth look at what your monthly and closing costs will look like based on your financial situation and goals.
-                        </p>
-                        <Link to="/Home">Try our mortgage calculator</Link>
-                    </div>
-                    <div className="helpseccard">
+            <div className="helpseccard">
+                <h3>Understanding Your Monthly Costs</h3>
+                <p>Get an in-depth look at your monthly and closing costs.</p>
+                <Link to="/Home">Try our mortgage calculator</Link>
+            </div>
 
-                        <h3>Get help with your down payment</h3>
-                        <p>
-                            You may be able to buy a home with just 3.5% down.saving for that can be challenging -down payment assistance programs can help.
-                        </p>
-                        <Link to="/Home">Find down payment help</Link>
-                    </div>
-                </div>
-            </section>
+            <div className="helpseccard">
+                <h3>Get Help With Your Down Payment</h3>
+                <p>Explore helpful information about saving for your new home.</p>
+                <Link to="/Home">Find down payment help</Link>
+            </div>
+        </div>
+    </div>
+</section>
             <section className="uniqsection">
                 <div className="uniqcontent">
-
                     <h3>Unique Homes</h3>
                     <p>Rocket Launches and Twin Rivers: Tour Florida' Most Private 16-Acre Waterfront Oasis</p>
-                    <Link to="/Home">Find down payment help</Link>
+                    <Link to="/Home">Find down payment help</Link>i
                 </div>
             </section>
 
-            <section class="news-section">
-                <div class="news-container">
+            <section className="news-section">
+    <div className="home-container">
+        <div className="news-heading">
+            <h2>Latest Real Estate News</h2>
+            <p>Explore the latest property news, trends and updates.</p>
+        </div>
 
-
-                    <div class="news-card">
-                        <div class="news-image">
-                            <img src={require("../Assets/news1.jpg")} alt="Real estate online listing" />
-
-                        </div>
-                        <div class="news-content">
-                            <h3>TikTok Scammers Are Using Real Home Listings To Con Renters Out...</h3>
-                        </div>
-                    </div>
-
-
-                    <div class="news-card">
-                        <div class="news-image">
-                            <img src={require("../Assets/news2.jpg")} alt="Modern stone house" />
-
-                        </div>
-                        <div class="news-content">
-                            <h3>How an Artsy Pennsylvania River Town Became an Architectural...</h3>
-                        </div>
-                    </div>
-
-
-                    <div class="news-card">
-                        <div class="news-image">
-                            <img src={require("../Assets/news3.jpg")} alt="Celebrity real estate" />
-
-                        </div>
-                        <div class="news-content">
-                            <h3>Hugh Jackman and Ex-Wife Deborra-Lee Furness Sell Their $2...</h3>
-                        </div>
-                    </div>
-
-
-                    <div class="news-card">
-                        <div class="news-image">
-                            <img src={require("../Assets/news4.jpg")} alt="Unique homes" />
-
-                        </div>
-                        <div class="news-content">
-                            <h3>Can You Guess Where This House Is?</h3>
-                        </div>
-                    </div>
-
+        <div className="news-container">
+            <div className="news-card">
+                <div className="news-image">
+                    <img src={require("../Assets/news1.jpg")} alt="Real estate news" />
                 </div>
-            </section>
+                <div className="news-content">
+                    <h3>TikTok Scammers Are Using Real Home Listings To Con Renters Out...</h3>
+                </div>
+            </div>
+
+            <div className="news-card">
+                <div className="news-image">
+                    <img src={require("../Assets/news2.jpg")} alt="Modern house" />
+                </div>
+                <div className="news-content">
+                    <h3>How an Artsy Pennsylvania River Town Became an Architectural...</h3>
+                </div>
+            </div>
+
+            <div className="news-card">
+                <div className="news-image">
+                    <img src={require("../Assets/news3.jpg")} alt="Celebrity real estate" />
+                </div>
+                <div className="news-content">
+                    <h3>Hugh Jackman and Ex-Wife Deborra-Lee Furness Sell Their $2...</h3>
+                </div>
+            </div>
+
+            <div className="news-card">
+                <div className="news-image">
+                    <img src={require("../Assets/news4.jpg")} alt="Unique homes" />
+                </div>
+                <div className="news-content">
+                    <h3>Can You Guess Where This House Is?</h3>
+                </div>
+            </div>
+        </div>
+    </div>
+</section>
 
         </div>
 
 
     );
 }
-
 export default Home;

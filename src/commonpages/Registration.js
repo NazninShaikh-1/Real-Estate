@@ -3,7 +3,6 @@ function Registration() {
     return (
         <div className="registration-page">
             <div className="registration-container">
-
                 <div className="registration-left">
                     <span>WELCOME TO ESTATEHUB</span>
                     <h1>Find Your Dream Property Today.</h1>
@@ -39,8 +38,7 @@ function Registration() {
                                 <input
                                     type="tel"
                                     placeholder="Enter your phone number"
-                                    required
-                                />
+                                    required/>
                             </div>
                         </div>
 
@@ -93,5 +91,4 @@ function Registration() {
         </div>
     );
 }
-
 export default Registration;

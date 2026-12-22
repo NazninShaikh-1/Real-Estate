@@ -64,7 +64,7 @@ function Blog() {
                             <div className="blog-card-footer">
                                 <small>December 08, 2026</small>
                                 
-                                 <Link to="/Home">Read More <FaArrowRight /></Link>
+                                 <Link to="/BlogDetails1">Read More <FaArrowRight /></Link>
                             </div>
                         </div>
                     </div>
@@ -83,7 +83,7 @@ function Blog() {
                             </p>
                             <div className="blog-card-footer">
                                 <small>December 05, 2026</small>
-                                <Link to="/Home">Read More <FaArrowRight /></Link>
+                                <Link to="/BlogDetails2">Read More <FaArrowRight /></Link>
                             </div>
                         </div>
                     </div>
@@ -102,7 +102,7 @@ function Blog() {
                             </p>
                             <div className="blog-card-footer">
                                 <small>December 02, 2026</small>
-                                <Link to="/Home">Read More <FaArrowRight /></Link>
+                                <Link to="/BlogDetails3">Read More <FaArrowRight /></Link>
                             </div>
                         </div>
                     </div>
@@ -116,7 +116,7 @@ function Blog() {
                     Get the latest property news, guides and real estate insights.
                 </p>
                 
-                <Link to="/Home">Contact Us </Link>
+                <Link to="/Contactus">Contact Us </Link>
             </section>
         </>
     );

@@ -102,7 +102,6 @@ function Contactus() {
                                     required
                                 />
                             </div>
-
                             <div className="contact-input-group">
                                 <label>Message</label>
                                 <textarea
@@ -111,12 +110,9 @@ function Contactus() {
                                     required
                                 ></textarea>
                             </div>
-
                             <button type="submit">Send Message</button>
-
                         </form>
                     </div>
-
                 </div>
             </section>
 
@@ -132,5 +128,4 @@ function Contactus() {
         </>
     );
 }
-
 export default Contactus;

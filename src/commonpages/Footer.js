@@ -14,7 +14,7 @@ function Footer() {
             <div className="footer-container">
 
                 <div className="footer-content">
-
+                        
                     <div className="footer-about">
                         <Link to="/Home" className="footer-logo">
                             <IoHome className="svg" />
@@ -56,8 +56,8 @@ function Footer() {
                     <div className="footer-contact">
                         <h3>Contact Us</h3>
                         <p><FaMapMarkerAlt /> Surat, Gujarat, India</p>
-                        <p><FaEnvelope />Email: info@estatehub.com</p>
-                        <p><FaPhoneAlt />Phone: +91 98765 43210</p>
+                        <p><FaEnvelope /> Email: info@estatehub.com</p>
+                        <p><FaPhoneAlt /> Phone: +91 98765 43210</p>
                     </div>
 
                 </div>
